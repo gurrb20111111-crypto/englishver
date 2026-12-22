@@ -12,6 +12,7 @@ Middle school technology teacher in Seoul and former cybersecurity specialist on
 | Project | What it is |
 |---|---|
 | [abl100-reverse-engineering](https://github.com/gurrb20111111-crypto/abl100-reverse-engineering) | Reverse engineering a Casio ABL-100WE watch: BLE GATT reconnaissance, teardown, and identification of its BLE SoC as a Renesas DA14531, with a hypothesis log that tracks which assumptions the evidence overturned |
+| [Data recovery write-up](data-recovery.md) | Recovering about 500 GB from a 2 TB external HDD that Windows showed as RAW: SMART-based diagnosis, read-only extraction with DMDE, and three wrong conclusions (mine, the AI's, and one we shared) that I caught and corrected |
 | [pwn.seclab](https://claude.ai/artifact/PuRZs8qcw2cUQNY9wSJDR8) | A personal web app for studying binary exploitation by tracing stack operations at the assembly level (in Korean) |
 
 ## Tools I built for my school
