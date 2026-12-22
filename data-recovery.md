@@ -1,6 +1,8 @@
 # Recovering 500 GB from a 2 TB external HDD that Windows showed as RAW
 
-*September 2026. English adaptation of my Korean blog post ([original](https://blog.naver.com/useryim/224400569081)). The English version was condensed and translated with AI assistance and checked by me. The recovery itself was done by hand on the drive described below.*
+*September 2026. English adaptation of my Korean blog post. The English version was condensed and translated with AI assistance and checked by me. The recovery itself was done by hand on the drive described below.*
+
+> 📷 **Photos and screenshots from the actual work** (CrystalDiskInfo readings, the DMDE folder tree, the 12 KB/s transfer, and more) are in the original post, in Korean: **[blog.naver.com/useryim/224400569081](https://blog.naver.com/useryim/224400569081)**
 
 **Summary.** A colleague's 2 TB external hard drive, holding several years of work files, stopped opening. Windows reported the volume as RAW and offered to format it. I read the drive's SMART data, concluded that the file system metadata was intact but sat near physically damaged sectors, and copied the data off read-only with DMDE. In the end I recovered about 500 GB, essentially everything on the drive, with folder structure and file names preserved. The work was done at the owner's request and with their consent. I did not open the contents of the files, and identifying details are removed here.
 
